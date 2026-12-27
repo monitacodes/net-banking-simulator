@@ -1,5 +1,7 @@
 # NetBanking Simulator
 
+**Live demo:** https://monitacodes.github.io/net-banking-simulator/
+
 A small front-end demo of an online banking page. Open `bank.html` in a browser.
 
 ## What it does
